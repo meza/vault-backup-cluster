@@ -1,6 +1,6 @@
 module github.com/meza/vault-backup-cluster
 
-go 1.25.9
+go 1.26.12
 
 require (
 	github.com/hashicorp/consul/api v1.34.1
